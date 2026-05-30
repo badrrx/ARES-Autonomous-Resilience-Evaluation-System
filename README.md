@@ -66,8 +66,8 @@ ARES implements direct REST integrations to eliminate latency overhead:
 ### Backend Deployment
 1. Clone the repository and navigate to the project directory:
    ```bash
-   git clone [https://github.com/yourusername/llm-resilience-sandbox.git](https://github.com/yourusername/llm-resilience-sandbox.git)
-   cd llm-resilience-sandbox
+   git clone https://github.com/badrrx/ARES-Autonomous-Resilience-Evaluation-System.git
+   
 Compile and launch the ARES high-frequency Go engine:
 
 Bash
