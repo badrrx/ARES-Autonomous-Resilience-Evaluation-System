@@ -68,6 +68,12 @@ ARES implements direct REST integrations to eliminate latency overhead:
    ```bash
    git clone https://github.com/badrrx/ARES-Autonomous-Resilience-Evaluation-System.git
    
+   # If you used 'git clone', enter the directory using:
+   cd ARES-Autonomous-Resilience-Evaluation-System
+
+   # OR: If you downloaded the project as a ZIP file, enter using:
+   cd ARES-Autonomous-Resilience-Evaluation-System-main
+   
 Compile and launch the ARES high-frequency Go engine:
 
 Bash
